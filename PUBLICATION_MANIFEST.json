@@ -1,0 +1,173 @@
+{
+  "files": {
+    ".github/workflows/pages.yml": {
+      "bytes": 1218,
+      "sha256": "6127eeb64950c742d50ed9ae1faa51b0ea1b2065306d0ed9d046ba9dcb54ea37"
+    },
+    ".gitignore": {
+      "bytes": 39,
+      "sha256": "3e2d8d9c57ef4bdfebee46d0f129eed3e81610310bdd43082c19978bf5f6b3c8"
+    },
+    "DESIGN.md": {
+      "bytes": 3729,
+      "sha256": "8594089aba0aa1756c15c78be38bedfca182b72c8d4677d024ff7558cab445c5"
+    },
+    "DEVIATIONS.md": {
+      "bytes": 2427,
+      "sha256": "d7343078308aec173f1ca03db4a63c50449934fb1e7bc8284de2d8b1dd97caa5"
+    },
+    "FINDINGS.md": {
+      "bytes": 3568,
+      "sha256": "fe9f2e0315190b43eed4555550e515631d32aae091935ea1180c8b11a6d1f071"
+    },
+    "LICENSE": {
+      "bytes": 1070,
+      "sha256": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b"
+    },
+    "NOTICE.md": {
+      "bytes": 1453,
+      "sha256": "f115d8485087094314e1ccb413cfc6ac46c3f94a530e973175a47b4ac581cd1f"
+    },
+    "PROTOCOL.md": {
+      "bytes": 6514,
+      "sha256": "f54d48bb54b85d217a3a64cda5dd8907b0fb94cfa97a44348232f6bbb1c26ff7"
+    },
+    "QA.md": {
+      "bytes": 3778,
+      "sha256": "50dc4f118fe437e1c4546b34efc11f51e31e0fb620ea5671f8e1a70da48fb6c2"
+    },
+    "README.md": {
+      "bytes": 3577,
+      "sha256": "da096bce7fda70a51175d670149386d39d9178ef927b7c18c23e5cf468a1001d"
+    },
+    "SOURCES.md": {
+      "bytes": 3928,
+      "sha256": "621a74d3f9ea9bf92e9be432ec1809754346ad4e2689650e22e709701f35b2ad"
+    },
+    "build.py": {
+      "bytes": 2838,
+      "sha256": "2f800cc80578cfd0a3250ee4d9b037a94bd1b348c716d72b3bfe36f9c2bb6f9a"
+    },
+    "inputs/cohort.json": {
+      "bytes": 2264012,
+      "sha256": "47560054de48f91a7639f69f5cf4ff5a40c7d423d53bce4031ab7c26f49fcd1b"
+    },
+    "inputs/seal.json": {
+      "bytes": 356,
+      "sha256": "c64373d8c31f0b9cd61664b91eda3e6562ece75205c21e099764f3530a4a23c0"
+    },
+    "research/check_controls.py": {
+      "bytes": 5647,
+      "sha256": "822f456bdc439a4a15fb2c8fb683492cf1ab5768fcd92f65b65d72402c1880d5"
+    },
+    "research/check_study.py": {
+      "bytes": 8076,
+      "sha256": "e2ed1cb088f7ebc7a3e142fea21187e275d93cf3ae25d1d2d80dfdb478cc8fc8"
+    },
+    "research/generate_inputs.py": {
+      "bytes": 1781,
+      "sha256": "a25c9ca11199d1aab22cf4796ae5ae5a757779206a10be42a802c625561f7557"
+    },
+    "research/seal.py": {
+      "bytes": 510,
+      "sha256": "e0d85bb935de1b887a1a04ca4867c8851c734dd3eca11a125f42e3e0108f7589"
+    },
+    "research/study.py": {
+      "bytes": 7502,
+      "sha256": "02a46388e9e93b29fc6a23a1dc5c7c7fa89e702eb77d082f6a4c08dc467c9336"
+    },
+    "results/commands-timed-replay.json": {
+      "bytes": 3926,
+      "sha256": "09f3b9ce0f454a2a74ba635f2463df67032a37e3ab3fe05204b94237ffd200db"
+    },
+    "results/controls.json": {
+      "bytes": 1007,
+      "sha256": "5f28c0799817ccf043a3d8e145fc38b444d99948ca936e386a10ae498fd2150f"
+    },
+    "results/correction-record.json": {
+      "bytes": 1153,
+      "sha256": "15c0bd2bbc4301008e2be1264f98c7fe9039aafb130f661558222b2723f3f252"
+    },
+    "results/environment.json": {
+      "bytes": 269,
+      "sha256": "f3edb7ca4c9f5483d2a19f10a2370013acda4731c677bcc1acb0bf3658fcddef"
+    },
+    "results/independent-check.json": {
+      "bytes": 379,
+      "sha256": "380e9c588337eeebf73416e71c2f69635a9a198b1924990132a57c5622b47ba1"
+    },
+    "results/study.json": {
+      "bytes": 18761280,
+      "sha256": "2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c"
+    },
+    "src/app.js": {
+      "bytes": 16375,
+      "sha256": "1790bf6e1501d04d87a36ffdb84fe76f42285b31a90c231520d1ec7ef1c8ff82"
+    },
+    "src/index.html": {
+      "bytes": 12804,
+      "sha256": "e1f54952f05aeb701173206d089392da9abb65a9ac74eb62af822c7970cc57a2"
+    },
+    "src/numerics.mjs": {
+      "bytes": 1644,
+      "sha256": "c60a3b8abe8c229cc26bb734fd83872214fdaed1c5043704ab2a519a539c1312"
+    },
+    "src/style.css": {
+      "bytes": 11649,
+      "sha256": "37c0975a75125284fdf7db603608c8b055719aa69ed923f65c0d2fa88275eb7a"
+    },
+    "wait_for_artifact.py": {
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    "website/404.html": {
+      "bytes": 269,
+      "sha256": "620b6acd7e25d2f25efcdf19c7d308b4b311278a0d7772b3b95df112727c11b8"
+    },
+    "website/NOTICE.md": {
+      "bytes": 1453,
+      "sha256": "f115d8485087094314e1ccb413cfc6ac46c3f94a530e973175a47b4ac581cd1f"
+    },
+    "website/app.ea78cf680d1f8385.js": {
+      "bytes": 18026,
+      "sha256": "ea78cf680d1f8385aa58e62062c7399e8c957b28a707c1740aac96f3f47b42f6"
+    },
+    "website/data/index.json": {
+      "bytes": 1491642,
+      "sha256": "69dd0c12fbd51118944bdd15d9ee88267fc9791f96a83c06c82778854495b922"
+    },
+    "website/data/variance-1.json": {
+      "bytes": 2224991,
+      "sha256": "953644e9cfe8bfb95b99970702208b811559dd2c34b30c3e250b1a8bfe0e31ef"
+    },
+    "website/data/variance-2.json": {
+      "bytes": 2244302,
+      "sha256": "6ad9c569bb3378203ed17107726262a42bb036826288e08909857ccc3f2908f9"
+    },
+    "website/data/variance-3.json": {
+      "bytes": 2241787,
+      "sha256": "00a874bbbafe297832622ac41cc09eb345cd3e3926addd899d71a69b30743409"
+    },
+    "website/data/variance-4.json": {
+      "bytes": 2241659,
+      "sha256": "ee08cd62f9c64893c8d3c87e16451cf3845ca8f40ef94c5f7e86adc55a7cf99b"
+    },
+    "website/data/variance-5.json": {
+      "bytes": 2251666,
+      "sha256": "7ef7374bbf8ec7d1f70f0113ee58fb46ab046f5eb86220260460be0630f0abc6"
+    },
+    "website/data/variance-6.json": {
+      "bytes": 2252211,
+      "sha256": "f5c73964c868c68054b8a99d5029f7415e51f216d32189b4299ce327236b691e"
+    },
+    "website/index.html": {
+      "bytes": 12820,
+      "sha256": "046d8bc9ff013201fc5bf642c0bd523f4a98a9adbb3b40e7dadad4e85d01988e"
+    },
+    "website/style.css": {
+      "bytes": 11649,
+      "sha256": "37c0975a75125284fdf7db603608c8b055719aa69ed923f65c0d2fa88275eb7a"
+    }
+  },
+  "scope": "Every public release file except this manifest; acquired sources and private QA/contact files excluded"
+}
