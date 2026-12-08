@@ -1,0 +1,8 @@
+{
+  "contexts_checked": 4608,
+  "method_receipts_checked": 23040,
+  "precision_digits": 60,
+  "implementation": "Independent closed-form scalar affine recurrences in principal coordinates; evaluator uses world matrices and iteration",
+  "study_file_sha256": "2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c",
+  "all_numeric_fields_and_decisions_checked": true
+}

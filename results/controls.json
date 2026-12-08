@@ -1,0 +1,46 @@
+{
+  "known_answers": 7,
+  "mutations_rejected": [
+    "endpoint",
+    "fixed_point",
+    "spectral_radius",
+    "small_proxy",
+    "density_subflows",
+    "symmetric_error_verdict"
+  ],
+  "malformed_rejected": [
+    "variances",
+    "lambda_squared",
+    "steps",
+    "mean",
+    "rotation_cos_sin"
+  ],
+  "invariances": {
+    "reverse_order": 4608,
+    "translation": 4608,
+    "rotation90": 4608,
+    "units10": 4608
+  },
+  "refinement": [
+    {
+      "step": "1/10",
+      "steps": 10,
+      "baseline_error": 0.015272532127477315,
+      "symmetric_error": 0.0003817337786296884
+    },
+    {
+      "step": "1/20",
+      "steps": 20,
+      "baseline_error": 0.00764103674212141,
+      "symmetric_error": 9.550798495437839e-05
+    },
+    {
+      "step": "1/40",
+      "steps": 40,
+      "baseline_error": 0.003821115264878787,
+      "symmetric_error": 2.388165944623752e-05
+    }
+  ],
+  "replay_byte_identical": true,
+  "replay_sha256": "2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "command": [
+      "python3",
+      "research/study.py"
+    ],
+    "seconds": 1.0110719170043012,
+    "returncode": 0,
+    "stdout": "{\n  \"contexts\": 4608,\n  \"method_receipts\": 23040,\n  \"symmetric_vs_baseline\": {\n    \"lower\": 3240,\n    \"tie\": 1368,\n    \"higher\": 0\n  },\n  \"methods\": {\n    \"density-then-kernel\": {\n      \"contexts\": 4608,\n      \"median_error\": 0.0015936173269986234,\n      \"p95_error\": 0.4079379986773896,\n      \"maximum_error\": 0.9026824220374369,\n      \"maximum_fixed_point_bias\": 0.9026824220374369,\n      \"noncontractive\": 0,\n      \"small_proxy\": 1328,\n      \"false_small_proxy\": 614\n    },\n    \"kernel-then-density\": {\n      \"contexts\": 4608,\n      \"median_error\": 0.001243394322694034,\n      \"p95_error\": 0.5015080520572973,\n      \"maximum_error\": 0.9075436015265183,\n      \"maximum_fixed_point_bias\": 0.9075436015265183,\n      \"noncontractive\": 0,\n      \"small_proxy\": 638,\n      \"false_small_proxy\": 107\n    },\n    \"symmetric\": {\n      \"contexts\": 4608,\n      \"median_error\": 3.487608696512594e-05,\n      \"p95_error\": 0.29954131032195663,\n      \"maximum_error\": 0.8960034631216068,\n      \"maximum_fixed_point_bias\": 0.8960034631216068,\n      \"noncontractive\": 0,\n      \"small_proxy\": 1318,\n      \"false_small_proxy\": 605\n    },\n    \"euler\": {\n      \"contexts\": 4608,\n      \"median_error\": 0.01466539278499129,\n      \"p95_error\": 4.071220861377093e+63,\n      \"maximum_error\": 9.464156046375817e+146,\n      \"maximum_fixed_point_bias\": 1.291849434706053e-13,\n      \"noncontractive\": 1824,\n      \"small_proxy\": 373,\n      \"false_small_proxy\": 126\n    },\n    \"exact\": {\n      \"contexts\": 4608,\n      \"median_error\": 0.0,\n      \"p95_error\": 0.0,\n      \"maximum_error\": 0.0,\n      \"maximum_fixed_point_bias\": 3.745105711133163e-14,\n      \"noncontractive\": 0,\n      \"small_proxy\": 822,\n      \"false_small_proxy\": 109\n    }\n  }\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "research/check_study.py"
+    ],
+    "seconds": 2.6537677500018617,
+    "returncode": 0,
+    "stdout": "{\n  \"contexts_checked\": 4608,\n  \"method_receipts_checked\": 23040,\n  \"precision_digits\": 60,\n  \"implementation\": \"Independent closed-form scalar affine recurrences in principal coordinates; evaluator uses world matrices and iteration\",\n  \"study_file_sha256\": \"2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c\",\n  \"all_numeric_fields_and_decisions_checked\": true\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "python3",
+      "research/check_controls.py"
+    ],
+    "seconds": 5.298770624998724,
+    "returncode": 0,
+    "stdout": "{\n  \"known_answers\": 7,\n  \"mutations_rejected\": [\n    \"endpoint\",\n    \"fixed_point\",\n    \"spectral_radius\",\n    \"small_proxy\",\n    \"density_subflows\",\n    \"symmetric_error_verdict\"\n  ],\n  \"malformed_rejected\": [\n    \"variances\",\n    \"lambda_squared\",\n    \"steps\",\n    \"mean\",\n    \"rotation_cos_sin\"\n  ],\n  \"invariances\": {\n    \"reverse_order\": 4608,\n    \"translation\": 4608,\n    \"rotation90\": 4608,\n    \"units10\": 4608\n  },\n  \"refinement\": [\n    {\n      \"step\": \"1/10\",\n      \"steps\": 10,\n      \"baseline_error\": 0.015272532127477315,\n      \"symmetric_error\": 0.0003817337786296884\n    },\n    {\n      \"step\": \"1/20\",\n      \"steps\": 20,\n      \"baseline_error\": 0.00764103674212141,\n      \"symmetric_error\": 9.550798495437839e-05\n    },\n    {\n      \"step\": \"1/40\",\n      \"steps\": 40,\n      \"baseline_error\": 0.003821115264878787,\n      \"symmetric_error\": 2.388165944623752e-05\n    }\n  ],\n  \"replay_byte_identical\": true,\n  \"replay_sha256\": \"2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c\"\n}\n",
+    "stderr": ""
+  }
+]

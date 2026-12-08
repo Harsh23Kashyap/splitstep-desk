@@ -1,0 +1,43 @@
+{
+  "first_study_sha256": "834a1542a902daa2733c7c126a8829ec609aa06997f26fb77f1aaeb0bfb1b4a6",
+  "corrected_study_sha256": "2e1168473b907971c31b6a673291b84e9c29ed22353b6cc63018faf3369ac46c",
+  "changed_case_ids": [
+    5,
+    21,
+    37,
+    53,
+    69,
+    133,
+    261,
+    293,
+    325,
+    389,
+    517,
+    549,
+    565,
+    581,
+    645
+  ],
+  "first_euler_summary": {
+    "contexts": 4608,
+    "median_error": 0.01466539278499129,
+    "p95_error": 4.071220861377093e+63,
+    "maximum_error": 9.464156046375817e+146,
+    "maximum_fixed_point_bias": 1.291849434706053e-13,
+    "noncontractive": 1824,
+    "small_proxy": 358,
+    "false_small_proxy": 120
+  },
+  "corrected_euler_summary": {
+    "contexts": 4608,
+    "median_error": 0.01466539278499129,
+    "p95_error": 4.071220861377093e+63,
+    "maximum_error": 9.464156046375817e+146,
+    "maximum_fixed_point_bias": 1.291849434706053e-13,
+    "noncontractive": 1824,
+    "small_proxy": 373,
+    "false_small_proxy": 126
+  },
+  "primary_comparison_unchanged": true,
+  "reason": "Exact rational inclusive-boundary decisions; no inputs, threshold, numerical endpoint or primary endpoint changed"
+}
