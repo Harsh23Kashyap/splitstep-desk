@@ -1,0 +1,8 @@
+{
+  "sealed_utc": "2026-12-08T04:16:03.736273+00:00",
+  "files": {
+    "PROTOCOL.md": "f54d48bb54b85d217a3a64cda5dd8907b0fb94cfa97a44348232f6bbb1c26ff7",
+    "research/generate_inputs.py": "a25c9ca11199d1aab22cf4796ae5ae5a757779206a10be42a802c625561f7557",
+    "inputs/cohort.json": "47560054de48f91a7639f69f5cf4ff5a40c7d423d53bce4031ab7c26f49fcd1b"
+  }
+}
